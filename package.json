@@ -1,0 +1,23 @@
+{
+  "name": "homepage",
+  "version": "1.0.0",
+  "description": "personal homepage assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ECU-Web-Development/assignment1-create-and-deploy-personal-web-page-DragonCloudBurst.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ECU-Web-Development/assignment1-create-and-deploy-personal-web-page-DragonCloudBurst/issues"
+  },
+  "homepage": "https://github.com/ECU-Web-Development/assignment1-create-and-deploy-personal-web-page-DragonCloudBurst#readme",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
